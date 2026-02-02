@@ -1,0 +1,19 @@
+#include <stdio.h>
+void main() 
+{
+    int you,date;
+    printf("enter the rating of you||date\n");
+    scanf("%d %d %d",&you,&date);
+    if(you<=2||date<=2)
+    {
+        printf("0");
+    }
+    else if(you>=2||date>=8)
+    {
+        printf("2");
+    }
+    else
+    {
+        printf("1");
+    }
+}
